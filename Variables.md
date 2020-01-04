@@ -17,8 +17,8 @@
 * **ORIGVEN** - Equal to the original vendor directory. This is more complex than you'd think with magisk or else I wouldn't have it here
 
 ## Variables for boot scripts (differ slightly from main installer ones)
-* **VEN** - Same as before
 * **MODID** - Same as before
 * **LIBDIR** - Same as before
 * **INFO** - Equal to the INFO file (contains a list of all installed files not in magisk mod directory)
-* **MODPATH** - Equal to current directory - if you read through the magisk developer guide, it's equivalent to $MODDIR
+* **MODPATH** - Equal to module directory
+* **MODDIR** - Equal to current directory, will be different that $MODPATH if script isn't installed in $MODPATH directory (such as with .core scripts)
