@@ -28,5 +28,5 @@ Syntax is the same as any magisk/supersu sepolicy statement. [(See here for more
 **[Functions](https://github.com/Zackptg5/MMT-Extended/wiki/Functions)**<br/>
 
 ***
-### [Support Thread](https://forum.xda-developers.com/apps/magisk/MMT-Extended)
+### [Support Thread](https://forum.xda-developers.com/apps/magisk/magisk-module-template-extended-mmt-ex-t4029819)
 ### [Changelog](https://github.com/Zackptg5/MMT-Extended/wiki/Changelog)
