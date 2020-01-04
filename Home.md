@@ -23,7 +23,7 @@ Syntax is the same as any magisk/supersu sepolicy statement. [(See here for more
 * DO NOT MODIFY ANY OTHER FILES THAN THOSE MENTIONED ABOVE - So all of the files you need to modify are located in the root and common folder of the zip
 * Note that you can delete any of the above listed files in the common folder if you're not using them
 
-#### Due to the variance between devices and root solutions, there's quite a few functions and variables, some of which you can use for your mod:
+#### Be sure to check out the variables and functions, they make your life easier:
 **[Variables](https://github.com/Zackptg5/MMT-Extended/wiki/Variables)**<br/>
 **[Functions](https://github.com/Zackptg5/MMT-Extended/wiki/Functions)**<br/>
 
