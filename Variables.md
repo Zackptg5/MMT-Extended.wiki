@@ -15,6 +15,7 @@
 * **IS64BIT** - Set to 'true' if 64 bit capable device is detected, set to 'false' otherwise
 * **ORIGDIR** - The original directory for device files (original files unaffected by magisk mounting). Equals `$MAGISKTMP/mirror` if in BOOTMODE, nothing otherwise (MAGISKTMP=`/sbin/.magisk`). This is useful if you're copying files from the device to your mod for modification.
 * **ORIGVEN** - Equal to the original vendor directory. This is more complex than you'd think with magisk or else I wouldn't have it here
+* **PERSISTMOD** - Equal to the persist folder for your magisk mod (you probably won't need this)
 
 ## Variables for boot scripts (differ slightly from main installer ones)
 * **MODID** - Same as before
