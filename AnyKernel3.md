@@ -8,7 +8,7 @@ There's a number of ways you can do this but one way is to:
 3. Add this function wherever you want ak3 to be run (such as in common/install.sh):
 `run_ak3() {
   cp -rf $MODPATH/common/addon/External-Tools/$ARCH32/tools/* $MODPATH/common/AnyKernel3/tools
-  cp_ch -i $MODPATH/common/AnyKernel3/META-INF/com/google/android/update-binary $TMPDIR/ak3/META-INF/com/google/android/update-binary 0755
+  cp_ch -n $MODPATH/common/AnyKernel3/META-INF/com/google/android/update-binary $TMPDIR/ak3/META-INF/com/google/android/update-binary 0755
   cd $MODPATH/common/AnyKernel3
   zip -qr0 $TMPDIR/ak3 .
   cd /
