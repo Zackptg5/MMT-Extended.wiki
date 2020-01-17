@@ -1,3 +1,12 @@
+### v1.2 - 1.17.2020
+* Fixed bug in debug log
+* Fixed DYNLIB so it won't move empty files (replacements) to vendor
+* Magisk manager only installs now - will automatically remove module if flashed in recovery
+* Removed extra crap that was needed for recovery installs
+* Removed common/uninstall and upgrade scripts, no need for them anymore
+* Removed mount_part function - no need for it now since recovery is no longer supported - just remount partition as rw
+* More in line with regular magisk module template now - flashing zip always installs/upgrades mod. To uninstall, use magisk manager
+
 ### v1.1 - 1.11.2020
 * No longer use .core - it'll be deprecated soon
 * Fix for uninstall

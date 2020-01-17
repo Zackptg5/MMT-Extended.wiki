@@ -1,7 +1,7 @@
 # Welcome to the MMT Extended wiki!
 
 ## What is MMT Extended?
-MMT-Ex (Magisk Module Template Extended) is an android template mod that allows you to create an installer that will properly place your files for any root solution, on any device. So rather than stressing about installing your mod, you can focusing on actually developing it.
+MMT-Ex (Magisk Module Template Extended) is an android magisk template mod that allows you to create an installer that will properly place your files/scripts for magisk modules. So rather than stressing about installing your mod, you can focusing on actually developing it.
 
 ## How do I make a MMT Extended mod?
 1. Add your mod info the module.prop. [(See here for what each variable is)](https://topjohnwu.github.io/Magisk/guides.html#moduleprop)
@@ -16,11 +16,11 @@ Proper syntax for props is same as magisk module template: `prop.name=value`
 `<Action> <source class> <target class> <permission class> { <permission1 permission2 permission3 etc.> }` 
 Syntax is the same as any magisk/supersu sepolicy statement. [(See here for more details on sepolicy patching)](https://su.chainfire.eu/#selinux-policies-audits).
 6. Add any custom install logic to common/install.sh
-7. Add any custom uninstall logic to common/uninstall.sh
-8. Add any custom upgrade only logic to common/upgrade.sh (it's highly unlikely you'll need this - normal upgrade process is uninstall followed by install - this is more for clearing app data or something)
-9. [Add any addons you want from here](https://github.com/Zackptg5/MMT-Extended-Addons) - follow the instructions in each one
-10. You can remove any files/folders in common that you aren't using EXCEPT functions.sh - don't touch that one
+7. [Add any addons you want from here](https://github.com/Zackptg5/MMT-Extended-Addons) - follow the instructions in each one
+8. You can remove any files/folders in common that you aren't using EXCEPT functions.sh - don't touch that one
+9. If you have something custom for uninstall (such as remounting a partition), put it at the top of uninstall.sh
 
+* If you have files/folders that don't always get installed (such as device or rom secific stuff), common folder is the best place to put them
 * DO NOT MODIFY ANY OTHER FILES THAN THOSE MENTIONED ABOVE - So all of the files you need to modify are located in the root and common folder of the zip
 * Note that you can delete any of the above listed files in the common folder if you're not using them
 

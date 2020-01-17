@@ -17,10 +17,6 @@ If no [file] is given, /system/build.prop is used<br/>
 Ex: `grep_prop id`
 * **is_mounted** <partition> - Checks if <partition> is mounted. Returns a value if it is, returns nothing otherwise.<br/>
 Ex: `is_mounted /vendor`
-* **mount_part** <partition_name> [flag] - Mounts partition with flags (You'll probably want to unmount it after you're done - Ex: `umount -l /odm`)<br/>
-If [flag] is not given, `rw` is used<br/>
-Ex: `mount_part odm`<br/>
-Ex2: `mount_part apex ro,loop,noatime`
 * **mktouch** <file> [input] - Creates an empty <file>, the directories for that file, and optionally, writes [input] to the file.<br/>
 Ex: `mktouch /system/etc/exlib.so`<br/>
 Ex2: `mktouch /system/etc/excfg.conf "example text"`
@@ -33,7 +29,7 @@ To add as late_start service script: `install_script -l $MODPATH/common/script.s
 Ex: `prop_process $MODPATH/common/customprops.prop`
 * **cp_ch** [arg] <source> <destination> - Copies/installs <source> file/directory to <destination>/target, backs up existing target file(s) if applicable, makes any needed folders if they don't already exist, and can set permissions if you specify them (Pretty nice huh?).<br/>
 Ex: `cp_ch $MODPATH/file /data/local/file`<br/>
-Has 3 different flags:
+Has 2 different flags:
   * **-r**: copy recursively. Use this to copy a folder.<br/>
 Ex: `cp_ch -r $MODPATH/common/audio $MODPATH/audio`<br/>
 Ex2: `cp_ch -r $MODPATH/common/audio $MODPATH`<br/>
