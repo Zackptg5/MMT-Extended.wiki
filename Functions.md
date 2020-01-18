@@ -1,6 +1,6 @@
 # Usable Functions (Other than ones in customize.sh)
 
-* **ui_print** <msg> - print <msg> to console<br/>
+* **ui_print** \<msg\> - print <msg> to console<br/>
 Use this instead of 'echo' as it will not display in custom recovery's console<br/>
 Ex: `ui_print "MMT Extended is awesome"`
 * **abort** <msg> - print error message <msg> to console and terminate installation<br/>
