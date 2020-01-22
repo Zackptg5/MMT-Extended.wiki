@@ -1,3 +1,9 @@
+### v1.3 - 1.22.2020
+* Move debug log to same location as magisk log - Download folder
+* Add proper chcon for vendor files - fixes various issues with audioflinger and maybe more with android Q
+* Remove empty folders after moving files for DYNLIB
+* Fix api check bug
+
 ### v1.2 - 1.17.2020
 * Fixed bug in debug log
 * Fixed DYNLIB so it won't move empty files (replacements) to vendor
