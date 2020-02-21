@@ -1,3 +1,8 @@
+### v1.4 - 2.20.2020
+* Add more vendor perms
+* Fixed uninstall.sh script install behavior - it'll install if there's files outside of modpath or if there's custom logic at the top of it
+* Misc bug fixes
+
 ### v1.3 - 1.22.2020
 * Move debug log to same location as magisk log - Download folder
 * Add proper chcon for vendor files - fixes various issues with audioflinger and maybe more with android Q
