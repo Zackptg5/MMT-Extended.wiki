@@ -1,3 +1,9 @@
+### v1.5 - 3.27.2020
+* Have debug log be part of regular log, remove superfluous stuff, module dev can just add what they want
+* Removed addon runtime confusion - all scripts are install.sh now
+* Added manufacturer option to device_check
+* Fixes for Magisk 20.4
+
 ### v1.4 - 2.20.2020
 * Add more vendor perms
 * Fixed uninstall.sh script install behavior - it'll install if there's files outside of modpath or if there's custom logic at the top of it
