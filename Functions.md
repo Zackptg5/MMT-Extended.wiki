@@ -20,8 +20,9 @@ Ex: `is_mounted /vendor`
 * **mktouch** \<file\> [input] - Creates an empty \<file\>, the directories for that file, and optionally, writes [input] to the file.<br/>
 Ex: `mktouch /system/etc/exlib.so`<br/>
 Ex2: `mktouch /system/etc/excfg.conf "example text"`
-* **device_check** \<device\> - Checks if android device is what's specified.<br/>
+* **device_check** \<device\> - Checks if android device or manufacturer is what's specified. Use `-m` flag to check manufacturer and either `-d` or no flash to check device.<br/>
 Ex - returns true if device is a nexus 5x (bullhead): `device_check "Bullhead"`
+Ex2: - returns true if device is a google one: `device_check -m "Google"`
 * **install_script** [type] \<file\> - Installs \<file\> (boot script) to proper location where [type] is equal to `-p` for post-fs-data or `-l` for service - $MODULEROOT/.core/service.d or post-fs-data.d (this is NOT for common/service.sh and common/post-fs-data.sh scripts, this is for any extra boot scripts you have)<br/>
 To add as post-fs-data script: Ex: `install_script -p $MODPATH/common/script.sh`<br/>
 To add as late_start service script: `install_script -l $MODPATH/common/script.sh`
