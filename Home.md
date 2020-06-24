@@ -20,7 +20,7 @@ Syntax is the same as any magisk/supersu sepolicy statement. [(See here for more
 8. You can remove any files/folders in common that you aren't using EXCEPT functions.sh - don't touch that one
 9. If you have something custom for uninstall (such as remounting a partition), put it at the top of uninstall.sh
 
-* If you have files/folders that don't always get installed (such as device or rom secific stuff), common folder is the best place to put them
+* If you have files/folders that don't always get installed (such as device or rom specific stuff), common folder is the best place to put them
 * DO NOT MODIFY ANY OTHER FILES THAN THOSE MENTIONED ABOVE - So all of the files you need to modify are located in the root and common folder of the zip
 * Note that you can delete any of the above listed files in the common folder if you're not using them
 
