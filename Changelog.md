@@ -1,3 +1,8 @@
+### v1.6 - 9.12.2020
+* Updates for latest magisk - minmagisk is 20 now
+* Added back ro.build.product to device_check for older roms
+* Moved credits so it'll work with latest magisk mod template
+
 ### v1.5 - 3.27.2020
 * Have debug log be part of regular log, remove superfluous stuff, module dev can just add what they want
 * Removed addon runtime confusion - all scripts are install.sh now
