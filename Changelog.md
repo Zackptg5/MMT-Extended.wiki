@@ -1,3 +1,10 @@
+### v1.8 - 11.21.2021
+* Fix for magisk canary
+* Minimum magisk version now 20.4
+
+### v1.7 - 9.9.2021
+* Small fix for magisk canary
+
 ### v1.6 - 9.12.2020
 * Updates for latest magisk - minmagisk is 20 now
 * Added back ro.build.product to device_check for older roms
