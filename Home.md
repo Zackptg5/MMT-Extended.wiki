@@ -34,4 +34,4 @@ Syntax is the same as any magisk/supersu sepolicy statement. [(See here for more
 
 ***
 ### [Support Thread](https://forum.xda-developers.com/apps/magisk/magisk-module-template-extended-mmt-ex-t4029819)
-### [Changelog](https://github.com/Zackptg5/MMT-Extended/wiki/Changelog)
+### [Changelog](https://github.com/Zackptg5/MMT-Extended/blob/master/changelog.md)
