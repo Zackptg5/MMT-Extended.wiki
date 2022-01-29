@@ -6,7 +6,7 @@ MMT-Ex (Magisk Module Template Extended) is an android magisk template mod that 
 ## How do I make a MMT Extended mod?
 1. Add your mod info the module.prop. [(See here for what each variable is)](https://topjohnwu.github.io/Magisk/guides.html#moduleprop)
 2. Comment or remove the updateJson line if you don't want to use magisk 24+ way of updating modules. Skip the below subsection if not using this<br/>
-  2a. Modify update.json file to match module.prop and url of your zip and changelog
+    2a. Modify update.json file to match module.prop and url of your zip and changelog
 3. Place your files in their respective directories in the system folder (where they'll be installed to). 3 exceptions to this:<br/>
 For apps: if the target device doesn't have a priv-app folder, all priv-app files will be installed to app instead<br/>
 For binaries: if target device doesn't have a xbin folder, all xbin files will be installer to bin instead<br/>
@@ -19,7 +19,7 @@ Proper syntax for props is same as magisk module template: `prop.name=value`
 Syntax is the same as any magisk/supersu sepolicy statement. [(See here for more details on sepolicy patching)](https://su.chainfire.eu/#selinux-policies-audits).
 7. Add any custom install logic to common/install.sh
 8. If not making a zygisk module, delete the zygisk folder and skip the below subsection. Otherwise:<br/>
-  8a. Follow the directions [here](https://github.com/topjohnwu/zygisk-module-sample)
+    8a. Follow the directions [here](https://github.com/topjohnwu/zygisk-module-sample)
 9. [Add any addons you want from here](https://github.com/Zackptg5/MMT-Extended-Addons) - follow the instructions in each one
 10. You can remove any files/folders in common that you aren't using EXCEPT functions.sh - don't touch that one
 11. If you have something custom for uninstall (such as remounting a partition), put it at the top of uninstall.sh
