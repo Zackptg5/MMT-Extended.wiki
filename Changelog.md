@@ -1,1 +1,1 @@
-https://raw.githubusercontent.com/Zackptg5/MMT-Extended/master/changelog.md
+[See here](https://github.com/Zackptg5/MMT-Extended/blob/master/changelog.md)
