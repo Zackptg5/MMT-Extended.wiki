@@ -10,7 +10,7 @@
 * **ARCH** - Truncated form of ABI - equal to `arm`, `arm64`, `x86`, or `x86_64`
 * **ARCH32** - Equal to the simplified cpu type of the device (useful for differentiating between 32 and 64bit cpus) - equal to `arm` or `x86`
 * **IS64BIT** - Set to 'true' if 64 bit capable device is detected, set to 'false' otherwise
-* **ORIGDIR** - The original directory for device files (original files unaffected by magisk mounting). Equals `$MAGISKTMP/mirror` (MAGISKTMP=`$(magisk --path)/.magisk`). This is useful if you're copying files from the device to your mod for modification.
+* **ORIGDIR** - The original directory for device files (original files unaffected by magisk mounting). Equals `$INTERNALDIR/mirror` (INTERNALDIR=`$(magisk --path)/.magisk`). This is useful if you're copying files from the device to your mod for modification.
 
 ## Variables for uninstall.sh and boot scripts (differ slightly from main installer ones)
 * **MODID** - Same as before
