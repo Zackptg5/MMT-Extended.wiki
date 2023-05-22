@@ -1,1 +1,1 @@
-Update updater
+[See here](https://github.com/Zackptg5/MMT-Extended/blob/master/changelog.md)
