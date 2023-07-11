@@ -33,6 +33,7 @@ Syntax is the same as any magisk/supersu sepolicy statement. [(See here for more
 #### Be sure to check out the variables and functions, they make your life easier:
 **[Variables](https://github.com/Zackptg5/MMT-Extended/wiki/Variables)**<br/>
 **[Functions](https://github.com/Zackptg5/MMT-Extended/wiki/Functions)**<br/>
+**[Supported Partitions](https://github.com/Zackptg5/MMT-Extended/wiki/Supported-Partitions)**<br/>
 
 ***
 ### [Support Thread](https://forum.xda-developers.com/apps/magisk/magisk-module-template-extended-mmt-ex-t4029819)
