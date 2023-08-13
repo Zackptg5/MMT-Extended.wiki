@@ -23,9 +23,10 @@ Ex2: `mktouch /system/etc/excfg.conf "example text"`
 * **device_check** \<device\> - Checks if android device or manufacturer is what's specified. Use `-m` flag to check manufacturer and either `-d` or no flash to check device.<br/>
 Ex - returns true if device is a nexus 5x (bullhead): `device_check "Bullhead"`<br/>
 Ex2: - returns true if device is a google one: `device_check -m "Google"`
-* **install_script** [type] \<file\> - Installs \<file\> (boot script) to proper location where [type] is equal to `-p` for post-fs-data or `-l` for service - $MODULEROOT/.core/service.d or post-fs-data.d (this is NOT for common/service.sh and common/post-fs-data.sh scripts, this is for any extra boot scripts you have)<br/>
-To add as post-fs-data script: Ex: `install_script -p $MODPATH/common/script.sh`<br/>
-To add as late_start service script: `install_script -l $MODPATH/common/script.sh`
+* **install_script** [type] \<file\> - Installs \<file\> (boot script) to proper location where [type] is equal to `-p` for post-fs-data, `-l` for service, or '-b' for boot-completed - $NVBASE/service.d, post-fs-data.d, or boot-completed.d (this is NOT for common/service.sh and common/post-fs-data.sh scripts, this is for any extra boot scripts you have). Boot-completed is KSU only - if magisk detected, will be installed as service script and logic will be added to script so it'll run after boot.<br/>
+To add as post-fs-data script: `install_script -p $MODPATH/common/script.sh`<br/>
+To add as late_start service script: `install_script -l $MODPATH/common/script.sh`<br/>
+To add as boot-completed script: `install_script -b $MODPATH/common/script.sh`
 * **prop_process** \<prop_file\> - Adds props in file to main system.prop file. Useful if you want different props set depending on device/rom/whatever.<br/>
 Ex: `prop_process $MODPATH/common/customprops.prop`
 * **cp_ch** [arg] \<source\> \<destination\> - Copies/installs \<source\> file/directory to \<destination\>/target, backs up existing target file(s) if applicable, makes any needed folders if they don't already exist, and can set permissions if you specify them (Pretty nice huh?).<br/>
