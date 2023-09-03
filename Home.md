@@ -16,6 +16,7 @@ For product and system_ext - same as vendor (system/product and system/system_ex
 4. Modify customize.sh for your mod (instructions for this are in the customize.sh file)
 5. Add post-fs-data.sh, service.sh, sepolicy.rule, and system.prop files in to the root of your installer as you would with any other magisk module [(See here for documentation on post-fs-data vs service boot scripts)](https://topjohnwu.github.io/Magisk/guides.html#boot-scripts)
 Proper syntax for props is same as magisk module template: `prop.name=value`
+  5a. Can add boot-completed.sh for KSU
 6. Add sepolicies to sepolicy.rule as listed [here](https://topjohnwu.github.io/Magisk/tools.html#magiskpolicy)
 Syntax is the same as any magisk/supersu sepolicy statement. [(See here for more details on sepolicy patching)](https://su.chainfire.eu/#selinux-policies-audits).
 7. Add any custom install logic to common/install.sh
